@@ -59,6 +59,18 @@ For this demonstration, the Jenkins controller and agent ran on the same Windows
 - Agent authentication uses a Jenkins-generated secret.
 - Never publish agent secrets or credentials.
 - WebSocket is used for agent communication.
+  ## Pipeline Execution
+
+A Jenkins Declarative Pipeline was configured using
+Pipeline script from SCM.
+
+The pipeline successfully:
+- Checked out the GitHub repository.
+- Executed on Windows-Agent-01.
+- Displayed hostname, username and Java version.
+- Completed both pipeline stages successfully.
+
+Final Status: SUCCESS
 
 ## Author
 Rohan Pandey
